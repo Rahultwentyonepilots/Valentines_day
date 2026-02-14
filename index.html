@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ramya ❤️ My Forever Valentine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    color: white;
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 36px;
+}
+
+h2 {
+    margin-top: 10px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#yes:hover {
+    transform: scale(1.15);
+}
+
+#no {
+    background-color: grey;
+    color: white;
+    position: absolute;
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Ramya ❤️</h1>
+<h2>Will you be my Valentine again this year? 😌</h2>
+
+<button id="yes" onclick="yesClicked()">YES ❤️</button>
+<button id="no" onmouseover="moveButton()" onclick="marriedAlert()">NO 😏</button>
+
+<div id="message"></div>
+
+<script>
+function yesClicked() {
+    document.getElementById("message").innerHTML = 
+    "I knew it Ramya 😍 You are my forever Valentine 💕 From Mr. Rahul to Mrs. Ramya — forever and always ❤️";
+}
+
+function moveButton() {
+    var button = document.getElementById("no");
+    var x = Math.random() * (window.innerWidth - 150);
+    var y = Math.random() * (window.innerHeight - 150);
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+
+function marriedAlert() {
+    alert("Too late Ramya 😌 You already married Mr. Rahul. No cancellation allowed! 💍❤️");
+}
+</script>
+
+</body>
+</html>
